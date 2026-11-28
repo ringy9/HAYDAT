@@ -331,7 +331,7 @@
     "placements": {
       "banner": {
         "enabled": true,
-        "network": "levelplay",
+        "network": "admob",
         "fallback_network": "admob",
         "show_on": [
           "matches",
