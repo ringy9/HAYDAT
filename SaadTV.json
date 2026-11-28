@@ -229,7 +229,7 @@
   },
   "ads_config": {
     "enabled": true,
-    "default_network": "levelplay",
+    "default_network": "admob",
     "fallback_network": "admob",
     "admob": {
       "enabled": true,
@@ -349,14 +349,14 @@
       },
       "rewarded": {
         "enabled": true,
-        "network": "levelplay",
+        "network": "admob",
         "show_on_first_match_click": false,
         "wait_for_load_ms": 2500,
         "fallback_to_interstitial": false
       },
       "interstitial": {
         "enabled": true,
-        "network": "levelplay",
+        "network": "admob",
         "fallback_network": "admob",
         "first_click": true,
         "first_click_only": false,
