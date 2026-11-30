@@ -254,7 +254,7 @@
         "meta"
       ],
       "every_n_clicks": 3,
-      "min_interval_seconds": 60,
+      "min_interval_seconds": 0,
       "before_player": true
     },
     "native": {
