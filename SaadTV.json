@@ -167,17 +167,17 @@
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 2",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 3",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         }
       ]
@@ -189,17 +189,17 @@
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 2",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 3",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         }
       ]
