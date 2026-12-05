@@ -161,8 +161,8 @@
       ]
     },
         {
-"fixture_id": 1557503,
-"match_label": "تشيلسي ضد ليفربول",
+    "fixture_id": 1557499,
+    "match_label": "برينتفورد ضد مانشستر سيتي",
       "thumbnail": "https://github.com/ringy9/pic/blob/main/thumbnailURL.png?raw=true",
       "servers": [
         {
@@ -183,23 +183,23 @@
       ]
     },
     {
-"fixture_id": 1552844,
-"match_label": "تولوز ضد باريس سان جيرمان",
+    "fixture_id": 1570476,
+    "match_label": "برشلونة ضد سيلتا فيغو",
       "thumbnail": "https://github.com/ringy9/pic/blob/main/thumbnailURL.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8",
+          "url": "https://live.notioncraft.studio/bein3/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 2",
-          "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8",
+          "url": "https://live.notioncraft.studio/bein3/index.m3u8",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 3",
-          "url": "https://iraqmaxpro.cc.cd/iraq/bein1/1080.m3u8",
+          "url": "https://iraqmaxpro.cc.cd/iraq/bein3/1080.m3u8",
           "type": "m3u8"
         }
       ]
