@@ -135,13 +135,13 @@
     "app_token": "",
     "dynamic_streams_enabled": true,
     "allow_default_stream_for_all": true,
-    "default_match_image": "https://github.com/ringy9/pic/blob/main/football-thumbnail.png?raw=true"
+    "default_match_image": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true"
   },
   "fixture_streams": [
     {
     "fixture_id": 1557480,
     "match_label": "إيفرتون ضد ليفربول",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail.png?raw=true",
+      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
@@ -163,7 +163,7 @@
         {
     "fixture_id": 1557499,
     "match_label": "برينتفورد ضد مانشستر سيتي",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail.png?raw=true",
+      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
@@ -185,7 +185,7 @@
     {
     "fixture_id": 1570476,
     "match_label": "برشلونة ضد سيلتا فيغو",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail.png?raw=true",
+      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
