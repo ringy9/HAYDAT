@@ -167,7 +167,7 @@
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
@@ -177,7 +177,7 @@
         },
         {
           "name": "السيرفر 3",
-          "url": "https://iraqmaxpro.cc.cd/iraq/bein1/1080.m3u8",
+          "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820",
           "type": "m3u8"
         }
       ]
