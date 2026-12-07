@@ -162,7 +162,7 @@
       ]
     },
         {
-    "fixture_id": 1557480,
+    "fixture_id": 1630001,
     "match_label": "توتنهام ضد أرسنال",
       "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
@@ -173,7 +173,7 @@
         },
         {
           "name": "السيرفر 2",
-          "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
