@@ -162,25 +162,93 @@
       ]
     },
         {
-    "fixture_id": 1557480,
-    "match_label": "توتنهام ضد أرسنال",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-      "servers": [
-        {
-          "name": "السيرفر 1",
-          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
-          "type": "m3u8"
-        },
-        {
-          "name": "السيرفر 2",
-          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
-          "type": "m3u8"
-        },
-        {
-          "name": "السيرفر 3",
-          "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820",
-          "type": "m3u8"
-        }
+    "fixture_id": 1635744,
+    "match_label": "فايكينغ ضد فينورد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635749,
+    "match_label": "فياريال ضد صباح",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635608,
+    "match_label": "أيك أثينا ضد غلطة سراي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635615,
+    "match_label": "روما ضد سبورتينغ لشبونة",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635618,
+    "match_label": "أستون فيلا ضد باريس سان جيرمان",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635626,
+    "match_label": "برشلونة ضد مانشستر سيتي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635633,
+    "match_label": "بايرن ميونخ ضد سلافيا براغ",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635696,
+    "match_label": "مانشستر يونايتد ضد لايبزيغ",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635699,
+    "match_label": "نابولي ضد كلوب بروج",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
       ]
     },
     {
