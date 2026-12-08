@@ -186,8 +186,8 @@
     "match_label": "أيك أثينا ضد غلطة سراي",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein7.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein7.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -196,8 +196,8 @@
     "match_label": "روما ضد سبورتينغ لشبونة",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -206,8 +206,8 @@
     "match_label": "أستون فيلا ضد باريس سان جيرمان",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -217,8 +217,8 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" }
     ]
   },
   {
@@ -226,8 +226,8 @@
     "match_label": "بايرن ميونخ ضد سلافيا براغ",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -236,8 +236,8 @@
     "match_label": "مانشستر يونايتد ضد لايبزيغ",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -246,8 +246,8 @@
     "match_label": "نابولي ضد كلوب بروج",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein8.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein8.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
       ]
     },
