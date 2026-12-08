@@ -252,13 +252,13 @@
       ]
     },
     {
-    "fixture_id": 1557480,
-    "match_label": "أتلتيك بلباو ضد ريال مدريد",
+  "fixture_id": 1630005,
+  "match_label": "الغرافة القطري ضد النصر السعودي",
       "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://live.notioncraft.studio/bein3/index.m3u8",
+          "url": "https://cdn-x-1.tofixtv.com/hls/bein3.m3u8",
           "type": "m3u8"
         },
         {
