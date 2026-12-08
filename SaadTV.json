@@ -207,7 +207,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein2.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -217,6 +217,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" }
     ]
@@ -227,7 +228,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein5.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
@@ -237,7 +238,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein4.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
     ]
   },
