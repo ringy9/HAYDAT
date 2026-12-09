@@ -166,7 +166,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://a12.kora-plus.li/live/b4.m3u8?token=8ixC_mVnl1Xa9VzJPmtHTFSmcNM&exp=1796840160", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" }
     ]
   },
