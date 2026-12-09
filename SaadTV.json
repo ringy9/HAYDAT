@@ -161,95 +161,86 @@
         }
       ]
     },
-        {
-    "fixture_id": 1557480,
-    "match_label": "فايكينغ ضد فينورد",
+    {
+    "fixture_id": 1635637, "match_label": "ريال بيتيس ضد كومو",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://5blogsimo.linkpc.net/my/555/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "فياريال ضد صباح",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://5blogsimo.linkpc.net/my/444/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" }
     ]
   },
   {
-    "fixture_id": 1557480,
-    "match_label": "أيك أثينا ضد غلطة سراي",
+    "fixture_id": 1635732, "match_label": "سلوفان براتيسلافا ضد شاختار دونيتسك",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635610, "match_label": "أرسنال ضد ريال مدريد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635650, "match_label": "بوروسيا دورتموند ضد إنتر ميلان",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635676, "match_label": "لاسك لينز ضد فنربخشة",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein7.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein7.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein7.m3u8", "type": "m3u8" }
     ]
   },
   {
-    "fixture_id": 1557480,
-    "match_label": "روما ضد سبورتينغ لشبونة",
+    "fixture_id": 1635687, "match_label": "ليفربول ضد بورتو",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8", "type": "m3u8" }
+      
     ]
   },
   {
-    "fixture_id": 1557480,
-    "match_label": "أستون فيلا ضد باريس سان جيرمان",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "برشلونة ضد مانشستر سيتي",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "بايرن ميونخ ضد سلافيا براغ",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein5.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "مانشستر يونايتد ضد لايبزيغ",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://cdn-x-1.tofixtv.com/hls/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "نابولي ضد كلوب بروج",
+    "fixture_id": 1635680, "match_label": "لانس ضد بودو غليمت",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein8.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein8.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b1.m3u8?token=sBRK6TOdIWHEcZdHfgMtW5ruaMw&exp=1796574820", "type": "m3u8" }
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein8.m3u8", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635706, "match_label": "آيندهوفن ضد أتلتيكو مدريد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1635740, "match_label": "شتوتغارت ضد ليل",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein6.m3u8", "type": "m3u8" }
       ]
     },
     {
