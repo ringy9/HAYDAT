@@ -166,9 +166,9 @@
   "match_label": "ليفربول ضد ليدز يونايتد",
   "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
   "servers": [
-    { "name": "السيرفر 1", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4", "type": "m3u8" },
+    { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
     { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 3", "url": "https://a14.kora-plus.li/live/b1.m3u8?token=0WEOgxbgDSgf7CbuwvwIUfgHSjk&exp=1796849388", "type": "m3u8" }
+    { "name": "السيرفر 3", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" }
   ]
 },
     {
