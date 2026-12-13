@@ -186,9 +186,9 @@
     "match_label": "نابولي ضد ميلان",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein4/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/ad1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://a16.kora-plus.li/live/ad1.m3u8?token=zkGswtxiP59C3UrzeChUNp7jE2c&exp=1797188328", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/ad1.m3u8", "type": "m3u8" }
     ]
   },
   {
