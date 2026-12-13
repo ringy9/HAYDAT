@@ -168,7 +168,7 @@
     "servers": [
       { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein2/index.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b2.m3u8?token=pESZy7mPuvHO3tqrTlzzKQ2JFuw&exp=1797191697", "type": "m3u8" }
     ]
   },
   {
